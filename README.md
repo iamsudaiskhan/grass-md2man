@@ -1,5 +1,7 @@
 # GRASS Markdown to man pages
 
+[![tests](https://github.com/iamsudaiskhan/grass-md2man/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsudaiskhan/grass-md2man/actions/workflows/tests.yml)
+
 Turns the Markdown docs of [GRASS GIS](https://grass.osgeo.org) into man pages. One Python file, no dependencies.
 
 ```bash
